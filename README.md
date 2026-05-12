@@ -6,7 +6,7 @@ Currently working on AI-powered systems involving autonomous coding agents, retr
 
 ### 🛠️ Tools & Technologies
 
-- Python, R, Java
+- Python, R, Java, C, C++
 - PyTorch, TensorFlow
 - Neo4j, MongoDB, PostgreSQL, MySQL
 - Docker, AWS, Git
