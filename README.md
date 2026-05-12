@@ -1,4 +1,21 @@
-## Hi there 👋
+## Hi there 👋, I'm Asma
+
+Data Scientist & AI Engineer passionate about ML/DL, Generative AI, and intelligent systems.
+
+Currently working on AI-powered systems involving autonomous coding agents, retrieval systems, and computational biology.
+
+### 🛠️ Tools & Technologies
+
+- Python, R, Java
+- PyTorch, TensorFlow
+- Neo4j, MongoDB, PostgreSQL, MySQL
+- Docker, AWS, Git
+- PowerBI, Tableau, D3.js
+
+## 📫 Contact
+
+- LinkedIn: linkedin.com/in/asma-hwimli
+- Email: asma.houimli@etudiant-fst.utm.tn
 
 <!--
 **Asma1233670/Asma1233670** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
