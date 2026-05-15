@@ -9,7 +9,7 @@ Currently working on AI-powered systems involving autonomous coding agents, retr
 - Python, R, Java, C, C++
 - PyTorch, TensorFlow
 - Neo4j, MongoDB, PostgreSQL, MySQL
-- Docker, AWS, Git
+- Docker, AWS, Git, Azure
 - PowerBI, Tableau, D3.js
 
 ## 📫 Contact
