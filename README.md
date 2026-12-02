@@ -15,7 +15,7 @@ Currently working on AI-powered systems involving autonomous coding agents, retr
 ## 📫 Contact
 
 - LinkedIn: linkedin.com/in/asma-hwimli
-- Email: asma.houimli@etudiant-fst.utm.tn
+- Email: asmaa.houimli@gmail.com
 
 <!--
 **Asma1233670/Asma1233670** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
